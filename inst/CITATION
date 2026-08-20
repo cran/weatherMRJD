@@ -1,0 +1,9 @@
+bibentry(
+  bibtype = "Manual",
+  title   = "pcsclr: Progressive Censoring Schemes with Competitive Latent-Risk",
+  author  = person("Okechukwu J.", "Obulezi", email = "oj.obulezi@unizik.edu.ng", role = c("aut", "cre")),
+  year    = "2026",
+  note    = "R package version 0.1.1",
+  doi     = "10.32614/CRAN.package.pcsclr",
+  url     = "https://CRAN.R-project.org/package=pcsclr"
+)
